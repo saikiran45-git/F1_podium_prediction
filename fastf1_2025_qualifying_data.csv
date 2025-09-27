@@ -1,0 +1,301 @@
+raceId,driverId,qualifyingPosition,grid,laps,didFinish,pitStopCount,driverSeasonPos,constructorSeasonPos,Top3,constructorName,forename,surname,nationality,circuitName,location,country,season,round
+2025-1,4,1.0,1.0,50,1,1,5,3,1,McLaren,L NORRIS,,,Melbourne,Melbourne,Australia,2025,1
+2025-1,81,2.0,2.0,50,1,1,5,3,1,McLaren,O PIASTRI,,,Melbourne,Melbourne,Australia,2025,1
+2025-1,1,3.0,3.0,50,1,1,5,3,1,Red Bull Racing,M VERSTAPPEN,,,Melbourne,Melbourne,Australia,2025,1
+2025-1,63,4.0,4.0,50,1,1,5,3,0,Mercedes,G RUSSELL,,,Melbourne,Melbourne,Australia,2025,1
+2025-1,22,5.0,5.0,50,1,1,5,3,0,Racing Bulls,Y TSUNODA,,,Melbourne,Melbourne,Australia,2025,1
+2025-1,23,6.0,6.0,50,1,1,5,3,0,Williams,A ALBON,,,Melbourne,Melbourne,Australia,2025,1
+2025-1,16,7.0,7.0,50,1,1,5,3,0,Ferrari,C LECLERC,,,Melbourne,Melbourne,Australia,2025,1
+2025-1,44,8.0,8.0,50,1,1,5,3,0,Ferrari,L HAMILTON,,,Melbourne,Melbourne,Australia,2025,1
+2025-1,10,9.0,9.0,50,1,1,5,3,0,Alpine,P GASLY,,,Melbourne,Melbourne,Australia,2025,1
+2025-1,55,10.0,10.0,50,1,1,5,3,0,Williams,C SAINZ,,,Melbourne,Melbourne,Australia,2025,1
+2025-1,6,11.0,11.0,50,1,1,5,3,0,Racing Bulls,I HADJAR,,,Melbourne,Melbourne,Australia,2025,1
+2025-1,14,12.0,12.0,50,1,1,5,3,0,Aston Martin,F ALONSO,,,Melbourne,Melbourne,Australia,2025,1
+2025-1,18,13.0,13.0,50,1,1,5,3,0,Aston Martin,L STROLL,,,Melbourne,Melbourne,Australia,2025,1
+2025-1,7,14.0,14.0,50,1,1,5,3,0,Alpine,J DOOHAN,,,Melbourne,Melbourne,Australia,2025,1
+2025-1,5,15.0,15.0,50,1,1,5,3,0,Kick Sauber,G BORTOLETO,,,Melbourne,Melbourne,Australia,2025,1
+2025-1,12,16.0,16.0,50,1,1,5,3,0,Mercedes,A ANTONELLI,,,Melbourne,Melbourne,Australia,2025,1
+2025-1,27,17.0,17.0,50,1,1,5,3,0,Kick Sauber,N HULKENBERG,,,Melbourne,Melbourne,Australia,2025,1
+2025-1,30,18.0,18.0,50,1,1,5,3,0,Red Bull Racing,L LAWSON,,,Melbourne,Melbourne,Australia,2025,1
+2025-1,31,19.0,19.0,50,1,1,5,3,0,Haas F1 Team,E OCON,,,Melbourne,Melbourne,Australia,2025,1
+2025-1,87,20.0,20.0,50,1,1,5,3,0,Haas F1 Team,O BEARMAN,,,Melbourne,Melbourne,Australia,2025,1
+2025-2,81,1.0,1.0,50,1,1,5,3,1,McLaren,O PIASTRI,,,Shanghai,Shanghai,China,2025,2
+2025-2,63,2.0,2.0,50,1,1,5,3,1,Mercedes,G RUSSELL,,,Shanghai,Shanghai,China,2025,2
+2025-2,4,3.0,3.0,50,1,1,5,3,1,McLaren,L NORRIS,,,Shanghai,Shanghai,China,2025,2
+2025-2,1,4.0,4.0,50,1,1,5,3,0,Red Bull Racing,M VERSTAPPEN,,,Shanghai,Shanghai,China,2025,2
+2025-2,44,5.0,5.0,50,1,1,5,3,0,Ferrari,L HAMILTON,,,Shanghai,Shanghai,China,2025,2
+2025-2,16,6.0,6.0,50,1,1,5,3,0,Ferrari,C LECLERC,,,Shanghai,Shanghai,China,2025,2
+2025-2,6,7.0,7.0,50,1,1,5,3,0,Racing Bulls,I HADJAR,,,Shanghai,Shanghai,China,2025,2
+2025-2,12,8.0,8.0,50,1,1,5,3,0,Mercedes,K ANTONELLI,,,Shanghai,Shanghai,China,2025,2
+2025-2,22,9.0,9.0,50,1,1,5,3,0,Racing Bulls,Y TSUNODA,,,Shanghai,Shanghai,China,2025,2
+2025-2,23,10.0,10.0,50,1,1,5,3,0,Williams,A ALBON,,,Shanghai,Shanghai,China,2025,2
+2025-2,31,11.0,11.0,50,1,1,5,3,0,Haas F1 Team,E OCON,,,Shanghai,Shanghai,China,2025,2
+2025-2,27,12.0,12.0,50,1,1,5,3,0,Kick Sauber,N HULKENBERG,,,Shanghai,Shanghai,China,2025,2
+2025-2,14,13.0,13.0,50,1,1,5,3,0,Aston Martin,F ALONSO,,,Shanghai,Shanghai,China,2025,2
+2025-2,18,14.0,14.0,50,1,1,5,3,0,Aston Martin,L STROLL,,,Shanghai,Shanghai,China,2025,2
+2025-2,55,15.0,15.0,50,1,1,5,3,0,Williams,C SAINZ,,,Shanghai,Shanghai,China,2025,2
+2025-2,10,16.0,16.0,50,1,1,5,3,0,Alpine,P GASLY,,,Shanghai,Shanghai,China,2025,2
+2025-2,87,17.0,17.0,50,1,1,5,3,0,Haas F1 Team,O BEARMAN,,,Shanghai,Shanghai,China,2025,2
+2025-2,7,18.0,18.0,50,1,1,5,3,0,Alpine,J DOOHAN,,,Shanghai,Shanghai,China,2025,2
+2025-2,5,19.0,19.0,50,1,1,5,3,0,Kick Sauber,G BORTOLETO,,,Shanghai,Shanghai,China,2025,2
+2025-2,30,20.0,20.0,50,1,1,5,3,0,Red Bull Racing,L LAWSON,,,Shanghai,Shanghai,China,2025,2
+2025-3,1,1.0,1.0,50,1,1,5,3,1,Red Bull Racing,M VERSTAPPEN,,,Suzuka,Suzuka,Japan,2025,3
+2025-3,4,2.0,2.0,50,1,1,5,3,1,McLaren,L NORRIS,,,Suzuka,Suzuka,Japan,2025,3
+2025-3,81,3.0,3.0,50,1,1,5,3,1,McLaren,O PIASTRI,,,Suzuka,Suzuka,Japan,2025,3
+2025-3,16,4.0,4.0,50,1,1,5,3,0,Ferrari,C LECLERC,,,Suzuka,Suzuka,Japan,2025,3
+2025-3,63,5.0,5.0,50,1,1,5,3,0,Mercedes,G RUSSELL,,,Suzuka,Suzuka,Japan,2025,3
+2025-3,12,6.0,6.0,50,1,1,5,3,0,Mercedes,K ANTONELLI,,,Suzuka,Suzuka,Japan,2025,3
+2025-3,6,7.0,7.0,50,1,1,5,3,0,Racing Bulls,I HADJAR,,,Suzuka,Suzuka,Japan,2025,3
+2025-3,44,8.0,8.0,50,1,1,5,3,0,Ferrari,L HAMILTON,,,Suzuka,Suzuka,Japan,2025,3
+2025-3,23,9.0,9.0,50,1,1,5,3,0,Williams,A ALBON,,,Suzuka,Suzuka,Japan,2025,3
+2025-3,87,10.0,10.0,50,1,1,5,3,0,Haas F1 Team,O BEARMAN,,,Suzuka,Suzuka,Japan,2025,3
+2025-3,10,11.0,11.0,50,1,1,5,3,0,Alpine,P GASLY,,,Suzuka,Suzuka,Japan,2025,3
+2025-3,55,12.0,12.0,50,1,1,5,3,0,Williams,C SAINZ,,,Suzuka,Suzuka,Japan,2025,3
+2025-3,14,13.0,13.0,50,1,1,5,3,0,Aston Martin,F ALONSO,,,Suzuka,Suzuka,Japan,2025,3
+2025-3,30,14.0,14.0,50,1,1,5,3,0,Racing Bulls,L LAWSON,,,Suzuka,Suzuka,Japan,2025,3
+2025-3,22,15.0,15.0,50,1,1,5,3,0,Red Bull Racing,Y TSUNODA,,,Suzuka,Suzuka,Japan,2025,3
+2025-3,27,16.0,16.0,50,1,1,5,3,0,Kick Sauber,N HULKENBERG,,,Suzuka,Suzuka,Japan,2025,3
+2025-3,5,17.0,17.0,50,1,1,5,3,0,Kick Sauber,G BORTOLETO,,,Suzuka,Suzuka,Japan,2025,3
+2025-3,31,18.0,18.0,50,1,1,5,3,0,Haas F1 Team,E OCON,,,Suzuka,Suzuka,Japan,2025,3
+2025-3,7,19.0,19.0,50,1,1,5,3,0,Alpine,J DOOHAN,,,Suzuka,Suzuka,Japan,2025,3
+2025-3,18,20.0,20.0,50,1,1,5,3,0,Aston Martin,L STROLL,,,Suzuka,Suzuka,Japan,2025,3
+2025-4,81,1.0,1.0,50,1,1,5,3,1,McLaren,O PIASTRI,,,Sakhir,Sakhir,Bahrain,2025,4
+2025-4,63,2.0,2.0,50,1,1,5,3,1,Mercedes,G RUSSELL,,,Sakhir,Sakhir,Bahrain,2025,4
+2025-4,16,3.0,3.0,50,1,1,5,3,1,Ferrari,C LECLERC,,,Sakhir,Sakhir,Bahrain,2025,4
+2025-4,12,4.0,4.0,50,1,1,5,3,0,Mercedes,K ANTONELLI,,,Sakhir,Sakhir,Bahrain,2025,4
+2025-4,10,5.0,5.0,50,1,1,5,3,0,Alpine,P GASLY,,,Sakhir,Sakhir,Bahrain,2025,4
+2025-4,4,6.0,6.0,50,1,1,5,3,0,McLaren,L NORRIS,,,Sakhir,Sakhir,Bahrain,2025,4
+2025-4,1,7.0,7.0,50,1,1,5,3,0,Red Bull Racing,M VERSTAPPEN,,,Sakhir,Sakhir,Bahrain,2025,4
+2025-4,55,8.0,8.0,50,1,1,5,3,0,Williams,C SAINZ,,,Sakhir,Sakhir,Bahrain,2025,4
+2025-4,44,9.0,9.0,50,1,1,5,3,0,Ferrari,L HAMILTON,,,Sakhir,Sakhir,Bahrain,2025,4
+2025-4,22,10.0,10.0,50,1,1,5,3,0,Red Bull Racing,Y TSUNODA,,,Sakhir,Sakhir,Bahrain,2025,4
+2025-4,7,11.0,11.0,50,1,1,5,3,0,Alpine,J DOOHAN,,,Sakhir,Sakhir,Bahrain,2025,4
+2025-4,6,12.0,12.0,50,1,1,5,3,0,Racing Bulls,I HADJAR,,,Sakhir,Sakhir,Bahrain,2025,4
+2025-4,27,13.0,13.0,50,1,1,5,3,0,Kick Sauber,N HULKENBERG,,,Sakhir,Sakhir,Bahrain,2025,4
+2025-4,14,14.0,14.0,50,1,1,5,3,0,Aston Martin,F ALONSO,,,Sakhir,Sakhir,Bahrain,2025,4
+2025-4,31,15.0,15.0,50,1,1,5,3,0,Haas F1 Team,E OCON,,,Sakhir,Sakhir,Bahrain,2025,4
+2025-4,23,16.0,16.0,50,1,1,5,3,0,Williams,A ALBON,,,Sakhir,Sakhir,Bahrain,2025,4
+2025-4,30,17.0,17.0,50,1,1,5,3,0,Racing Bulls,L LAWSON,,,Sakhir,Sakhir,Bahrain,2025,4
+2025-4,5,18.0,18.0,50,1,1,5,3,0,Kick Sauber,G BORTOLETO,,,Sakhir,Sakhir,Bahrain,2025,4
+2025-4,18,19.0,19.0,50,1,1,5,3,0,Aston Martin,L STROLL,,,Sakhir,Sakhir,Bahrain,2025,4
+2025-4,87,20.0,20.0,50,1,1,5,3,0,Haas F1 Team,O BEARMAN,,,Sakhir,Sakhir,Bahrain,2025,4
+2025-5,1,1.0,1.0,50,1,1,5,3,1,Red Bull Racing,M VERSTAPPEN,,,Jeddah,Jeddah,Saudi Arabia,2025,5
+2025-5,81,2.0,2.0,50,1,1,5,3,1,McLaren,O PIASTRI,,,Jeddah,Jeddah,Saudi Arabia,2025,5
+2025-5,63,3.0,3.0,50,1,1,5,3,1,Mercedes,G RUSSELL,,,Jeddah,Jeddah,Saudi Arabia,2025,5
+2025-5,16,4.0,4.0,50,1,1,5,3,0,Ferrari,C LECLERC,,,Jeddah,Jeddah,Saudi Arabia,2025,5
+2025-5,12,5.0,5.0,50,1,1,5,3,0,Mercedes,K ANTONELLI,,,Jeddah,Jeddah,Saudi Arabia,2025,5
+2025-5,55,6.0,6.0,50,1,1,5,3,0,Williams,C SAINZ,,,Jeddah,Jeddah,Saudi Arabia,2025,5
+2025-5,44,7.0,7.0,50,1,1,5,3,0,Ferrari,L HAMILTON,,,Jeddah,Jeddah,Saudi Arabia,2025,5
+2025-5,22,8.0,8.0,50,1,1,5,3,0,Red Bull Racing,Y TSUNODA,,,Jeddah,Jeddah,Saudi Arabia,2025,5
+2025-5,10,9.0,9.0,50,1,1,5,3,0,Alpine,P GASLY,,,Jeddah,Jeddah,Saudi Arabia,2025,5
+2025-5,4,10.0,10.0,50,1,1,5,3,0,McLaren,L NORRIS,,,Jeddah,Jeddah,Saudi Arabia,2025,5
+2025-5,23,11.0,11.0,50,1,1,5,3,0,Williams,A ALBON,,,Jeddah,Jeddah,Saudi Arabia,2025,5
+2025-5,30,12.0,12.0,50,1,1,5,3,0,Racing Bulls,L LAWSON,,,Jeddah,Jeddah,Saudi Arabia,2025,5
+2025-5,14,13.0,13.0,50,1,1,5,3,0,Aston Martin,F ALONSO,,,Jeddah,Jeddah,Saudi Arabia,2025,5
+2025-5,6,14.0,14.0,50,1,1,5,3,0,Racing Bulls,I HADJAR,,,Jeddah,Jeddah,Saudi Arabia,2025,5
+2025-5,87,15.0,15.0,50,1,1,5,3,0,Haas F1 Team,O BEARMAN,,,Jeddah,Jeddah,Saudi Arabia,2025,5
+2025-5,18,16.0,16.0,50,1,1,5,3,0,Aston Martin,L STROLL,,,Jeddah,Jeddah,Saudi Arabia,2025,5
+2025-5,7,17.0,17.0,50,1,1,5,3,0,Alpine,J DOOHAN,,,Jeddah,Jeddah,Saudi Arabia,2025,5
+2025-5,27,18.0,18.0,50,1,1,5,3,0,Kick Sauber,N HULKENBERG,,,Jeddah,Jeddah,Saudi Arabia,2025,5
+2025-5,31,19.0,19.0,50,1,1,5,3,0,Haas F1 Team,E OCON,,,Jeddah,Jeddah,Saudi Arabia,2025,5
+2025-5,5,20.0,20.0,50,1,1,5,3,0,Kick Sauber,G BORTOLETO,,,Jeddah,Jeddah,Saudi Arabia,2025,5
+2025-6,1,1.0,1.0,50,1,1,5,3,1,Red Bull Racing,M VERSTAPPEN,,,Miami,Miami,United States,2025,6
+2025-6,4,2.0,2.0,50,1,1,5,3,1,McLaren,L NORRIS,,,Miami,Miami,United States,2025,6
+2025-6,12,3.0,3.0,50,1,1,5,3,1,Mercedes,K ANTONELLI,,,Miami,Miami,United States,2025,6
+2025-6,81,4.0,4.0,50,1,1,5,3,0,McLaren,O PIASTRI,,,Miami,Miami,United States,2025,6
+2025-6,63,5.0,5.0,50,1,1,5,3,0,Mercedes,G RUSSELL,,,Miami,Miami,United States,2025,6
+2025-6,55,6.0,6.0,50,1,1,5,3,0,Williams,C SAINZ,,,Miami,Miami,United States,2025,6
+2025-6,23,7.0,7.0,50,1,1,5,3,0,Williams,A ALBON,,,Miami,Miami,United States,2025,6
+2025-6,16,8.0,8.0,50,1,1,5,3,0,Ferrari,C LECLERC,,,Miami,Miami,United States,2025,6
+2025-6,31,9.0,9.0,50,1,1,5,3,0,Haas F1 Team,E OCON,,,Miami,Miami,United States,2025,6
+2025-6,22,10.0,10.0,50,1,1,5,3,0,Red Bull Racing,Y TSUNODA,,,Miami,Miami,United States,2025,6
+2025-6,6,11.0,11.0,50,1,1,5,3,0,Racing Bulls,I HADJAR,,,Miami,Miami,United States,2025,6
+2025-6,44,12.0,12.0,50,1,1,5,3,0,Ferrari,L HAMILTON,,,Miami,Miami,United States,2025,6
+2025-6,5,13.0,13.0,50,1,1,5,3,0,Kick Sauber,G BORTOLETO,,,Miami,Miami,United States,2025,6
+2025-6,7,14.0,14.0,50,1,1,5,3,0,Alpine,J DOOHAN,,,Miami,Miami,United States,2025,6
+2025-6,30,15.0,15.0,50,1,1,5,3,0,Racing Bulls,L LAWSON,,,Miami,Miami,United States,2025,6
+2025-6,27,16.0,16.0,50,1,1,5,3,0,Kick Sauber,N HULKENBERG,,,Miami,Miami,United States,2025,6
+2025-6,14,17.0,17.0,50,1,1,5,3,0,Aston Martin,F ALONSO,,,Miami,Miami,United States,2025,6
+2025-6,10,18.0,18.0,50,1,1,5,3,0,Alpine,P GASLY,,,Miami,Miami,United States,2025,6
+2025-6,18,19.0,19.0,50,1,1,5,3,0,Aston Martin,L STROLL,,,Miami,Miami,United States,2025,6
+2025-6,87,20.0,20.0,50,1,1,5,3,0,Haas F1 Team,O BEARMAN,,,Miami,Miami,United States,2025,6
+2025-7,81,1.0,1.0,50,1,1,5,3,1,McLaren,O PIASTRI,,,Imola,Imola,Italy,2025,7
+2025-7,1,2.0,2.0,50,1,1,5,3,1,Red Bull Racing,M VERSTAPPEN,,,Imola,Imola,Italy,2025,7
+2025-7,63,3.0,3.0,50,1,1,5,3,1,Mercedes,G RUSSELL,,,Imola,Imola,Italy,2025,7
+2025-7,4,4.0,4.0,50,1,1,5,3,0,McLaren,L NORRIS,,,Imola,Imola,Italy,2025,7
+2025-7,14,5.0,5.0,50,1,1,5,3,0,Aston Martin,F ALONSO,,,Imola,Imola,Italy,2025,7
+2025-7,55,6.0,6.0,50,1,1,5,3,0,Williams,C SAINZ,,,Imola,Imola,Italy,2025,7
+2025-7,23,7.0,7.0,50,1,1,5,3,0,Williams,A ALBON,,,Imola,Imola,Italy,2025,7
+2025-7,18,8.0,8.0,50,1,1,5,3,0,Aston Martin,L STROLL,,,Imola,Imola,Italy,2025,7
+2025-7,6,9.0,9.0,50,1,1,5,3,0,Racing Bulls,I HADJAR,,,Imola,Imola,Italy,2025,7
+2025-7,10,10.0,10.0,50,1,1,5,3,0,Alpine,P GASLY,,,Imola,Imola,Italy,2025,7
+2025-7,16,11.0,11.0,50,1,1,5,3,0,Ferrari,C LECLERC,,,Imola,Imola,Italy,2025,7
+2025-7,44,12.0,12.0,50,1,1,5,3,0,Ferrari,L HAMILTON,,,Imola,Imola,Italy,2025,7
+2025-7,12,13.0,13.0,50,1,1,5,3,0,Mercedes,K ANTONELLI,,,Imola,Imola,Italy,2025,7
+2025-7,5,14.0,14.0,50,1,1,5,3,0,Kick Sauber,G BORTOLETO,,,Imola,Imola,Italy,2025,7
+2025-7,87,15.0,15.0,50,1,1,5,3,0,Haas F1 Team,O BEARMAN,,,Imola,Imola,Italy,2025,7
+2025-7,43,16.0,16.0,50,1,1,5,3,0,Alpine,F COLAPINTO,,,Imola,Imola,Italy,2025,7
+2025-7,30,17.0,17.0,50,1,1,5,3,0,Racing Bulls,L LAWSON,,,Imola,Imola,Italy,2025,7
+2025-7,27,18.0,18.0,50,1,1,5,3,0,Kick Sauber,N HULKENBERG,,,Imola,Imola,Italy,2025,7
+2025-7,31,19.0,19.0,50,1,1,5,3,0,Haas F1 Team,E OCON,,,Imola,Imola,Italy,2025,7
+2025-7,22,20.0,20.0,50,1,1,5,3,0,Red Bull Racing,Y TSUNODA,,,Imola,Imola,Italy,2025,7
+2025-8,4,1.0,1.0,50,1,1,5,3,1,McLaren,L NORRIS,,,Monaco,Monaco,Monaco,2025,8
+2025-8,16,2.0,2.0,50,1,1,5,3,1,Ferrari,C LECLERC,,,Monaco,Monaco,Monaco,2025,8
+2025-8,81,3.0,3.0,50,1,1,5,3,1,McLaren,O PIASTRI,,,Monaco,Monaco,Monaco,2025,8
+2025-8,44,4.0,4.0,50,1,1,5,3,0,Ferrari,L HAMILTON,,,Monaco,Monaco,Monaco,2025,8
+2025-8,1,5.0,5.0,50,1,1,5,3,0,Red Bull Racing,M VERSTAPPEN,,,Monaco,Monaco,Monaco,2025,8
+2025-8,6,6.0,6.0,50,1,1,5,3,0,Racing Bulls,I HADJAR,,,Monaco,Monaco,Monaco,2025,8
+2025-8,14,7.0,7.0,50,1,1,5,3,0,Aston Martin,F ALONSO,,,Monaco,Monaco,Monaco,2025,8
+2025-8,31,8.0,8.0,50,1,1,5,3,0,Haas F1 Team,E OCON,,,Monaco,Monaco,Monaco,2025,8
+2025-8,30,9.0,9.0,50,1,1,5,3,0,Racing Bulls,L LAWSON,,,Monaco,Monaco,Monaco,2025,8
+2025-8,23,10.0,10.0,50,1,1,5,3,0,Williams,A ALBON,,,Monaco,Monaco,Monaco,2025,8
+2025-8,55,11.0,11.0,50,1,1,5,3,0,Williams,C SAINZ,,,Monaco,Monaco,Monaco,2025,8
+2025-8,22,12.0,12.0,50,1,1,5,3,0,Red Bull Racing,Y TSUNODA,,,Monaco,Monaco,Monaco,2025,8
+2025-8,27,13.0,13.0,50,1,1,5,3,0,Kick Sauber,N HULKENBERG,,,Monaco,Monaco,Monaco,2025,8
+2025-8,63,14.0,14.0,50,1,1,5,3,0,Mercedes,G RUSSELL,,,Monaco,Monaco,Monaco,2025,8
+2025-8,12,15.0,15.0,50,1,1,5,3,0,Mercedes,K ANTONELLI,,,Monaco,Monaco,Monaco,2025,8
+2025-8,5,16.0,16.0,50,1,1,5,3,0,Kick Sauber,G BORTOLETO,,,Monaco,Monaco,Monaco,2025,8
+2025-8,87,17.0,17.0,50,1,1,5,3,0,Haas F1 Team,O BEARMAN,,,Monaco,Monaco,Monaco,2025,8
+2025-8,10,18.0,18.0,50,1,1,5,3,0,Alpine,P GASLY,,,Monaco,Monaco,Monaco,2025,8
+2025-8,18,19.0,19.0,50,1,1,5,3,0,Aston Martin,L STROLL,,,Monaco,Monaco,Monaco,2025,8
+2025-8,43,20.0,20.0,50,1,1,5,3,0,Alpine,F COLAPINTO,,,Monaco,Monaco,Monaco,2025,8
+2025-9,81,1.0,1.0,50,1,1,5,3,1,McLaren,O PIASTRI,,,Barcelona,Barcelona,Spain,2025,9
+2025-9,4,2.0,2.0,50,1,1,5,3,1,McLaren,L NORRIS,,,Barcelona,Barcelona,Spain,2025,9
+2025-9,1,3.0,3.0,50,1,1,5,3,1,Red Bull Racing,M VERSTAPPEN,,,Barcelona,Barcelona,Spain,2025,9
+2025-9,63,4.0,4.0,50,1,1,5,3,0,Mercedes,G RUSSELL,,,Barcelona,Barcelona,Spain,2025,9
+2025-9,44,5.0,5.0,50,1,1,5,3,0,Ferrari,L HAMILTON,,,Barcelona,Barcelona,Spain,2025,9
+2025-9,12,6.0,6.0,50,1,1,5,3,0,Mercedes,K ANTONELLI,,,Barcelona,Barcelona,Spain,2025,9
+2025-9,16,7.0,7.0,50,1,1,5,3,0,Ferrari,C LECLERC,,,Barcelona,Barcelona,Spain,2025,9
+2025-9,10,8.0,8.0,50,1,1,5,3,0,Alpine,P GASLY,,,Barcelona,Barcelona,Spain,2025,9
+2025-9,6,9.0,9.0,50,1,1,5,3,0,Racing Bulls,I HADJAR,,,Barcelona,Barcelona,Spain,2025,9
+2025-9,14,10.0,10.0,50,1,1,5,3,0,Aston Martin,F ALONSO,,,Barcelona,Barcelona,Spain,2025,9
+2025-9,23,11.0,11.0,50,1,1,5,3,0,Williams,A ALBON,,,Barcelona,Barcelona,Spain,2025,9
+2025-9,5,12.0,12.0,50,1,1,5,3,0,Kick Sauber,G BORTOLETO,,,Barcelona,Barcelona,Spain,2025,9
+2025-9,30,13.0,13.0,50,1,1,5,3,0,Racing Bulls,L LAWSON,,,Barcelona,Barcelona,Spain,2025,9
+2025-9,18,14.0,14.0,50,1,1,5,3,0,Aston Martin,L STROLL,,,Barcelona,Barcelona,Spain,2025,9
+2025-9,87,15.0,15.0,50,1,1,5,3,0,Haas F1 Team,O BEARMAN,,,Barcelona,Barcelona,Spain,2025,9
+2025-9,27,16.0,16.0,50,1,1,5,3,0,Kick Sauber,N HULKENBERG,,,Barcelona,Barcelona,Spain,2025,9
+2025-9,31,17.0,17.0,50,1,1,5,3,0,Haas F1 Team,E OCON,,,Barcelona,Barcelona,Spain,2025,9
+2025-9,55,18.0,18.0,50,1,1,5,3,0,Williams,C SAINZ,,,Barcelona,Barcelona,Spain,2025,9
+2025-9,43,19.0,19.0,50,1,1,5,3,0,Alpine,F COLAPINTO,,,Barcelona,Barcelona,Spain,2025,9
+2025-9,22,20.0,20.0,50,1,1,5,3,0,Red Bull Racing,Y TSUNODA,,,Barcelona,Barcelona,Spain,2025,9
+2025-10,63,1.0,1.0,50,1,1,5,3,1,Mercedes,G RUSSELL,,,Montréal,Montréal,Canada,2025,10
+2025-10,1,2.0,2.0,50,1,1,5,3,1,Red Bull Racing,M VERSTAPPEN,,,Montréal,Montréal,Canada,2025,10
+2025-10,81,3.0,3.0,50,1,1,5,3,1,McLaren,O PIASTRI,,,Montréal,Montréal,Canada,2025,10
+2025-10,12,4.0,4.0,50,1,1,5,3,0,Mercedes,K ANTONELLI,,,Montréal,Montréal,Canada,2025,10
+2025-10,44,5.0,5.0,50,1,1,5,3,0,Ferrari,L HAMILTON,,,Montréal,Montréal,Canada,2025,10
+2025-10,14,6.0,6.0,50,1,1,5,3,0,Aston Martin,F ALONSO,,,Montréal,Montréal,Canada,2025,10
+2025-10,4,7.0,7.0,50,1,1,5,3,0,McLaren,L NORRIS,,,Montréal,Montréal,Canada,2025,10
+2025-10,16,8.0,8.0,50,1,1,5,3,0,Ferrari,C LECLERC,,,Montréal,Montréal,Canada,2025,10
+2025-10,6,9.0,9.0,50,1,1,5,3,0,Racing Bulls,I HADJAR,,,Montréal,Montréal,Canada,2025,10
+2025-10,23,10.0,10.0,50,1,1,5,3,0,Williams,A ALBON,,,Montréal,Montréal,Canada,2025,10
+2025-10,22,11.0,11.0,50,1,1,5,3,0,Red Bull Racing,Y TSUNODA,,,Montréal,Montréal,Canada,2025,10
+2025-10,43,12.0,12.0,50,1,1,5,3,0,Alpine,F COLAPINTO,,,Montréal,Montréal,Canada,2025,10
+2025-10,27,13.0,13.0,50,1,1,5,3,0,Kick Sauber,N HULKENBERG,,,Montréal,Montréal,Canada,2025,10
+2025-10,87,14.0,14.0,50,1,1,5,3,0,Haas F1 Team,O BEARMAN,,,Montréal,Montréal,Canada,2025,10
+2025-10,31,15.0,15.0,50,1,1,5,3,0,Haas F1 Team,E OCON,,,Montréal,Montréal,Canada,2025,10
+2025-10,5,16.0,16.0,50,1,1,5,3,0,Kick Sauber,G BORTOLETO,,,Montréal,Montréal,Canada,2025,10
+2025-10,55,17.0,17.0,50,1,1,5,3,0,Williams,C SAINZ,,,Montréal,Montréal,Canada,2025,10
+2025-10,18,18.0,18.0,50,1,1,5,3,0,Aston Martin,L STROLL,,,Montréal,Montréal,Canada,2025,10
+2025-10,30,19.0,19.0,50,1,1,5,3,0,Racing Bulls,L LAWSON,,,Montréal,Montréal,Canada,2025,10
+2025-10,10,20.0,20.0,50,1,1,5,3,0,Alpine,P GASLY,,,Montréal,Montréal,Canada,2025,10
+2025-11,4,1.0,1.0,50,1,1,5,3,1,McLaren,L NORRIS,,,Spielberg,Spielberg,Austria,2025,11
+2025-11,16,2.0,2.0,50,1,1,5,3,1,Ferrari,C LECLERC,,,Spielberg,Spielberg,Austria,2025,11
+2025-11,81,3.0,3.0,50,1,1,5,3,1,McLaren,O PIASTRI,,,Spielberg,Spielberg,Austria,2025,11
+2025-11,44,4.0,4.0,50,1,1,5,3,0,Ferrari,L HAMILTON,,,Spielberg,Spielberg,Austria,2025,11
+2025-11,63,5.0,5.0,50,1,1,5,3,0,Mercedes,G RUSSELL,,,Spielberg,Spielberg,Austria,2025,11
+2025-11,30,6.0,6.0,50,1,1,5,3,0,Racing Bulls,L LAWSON,,,Spielberg,Spielberg,Austria,2025,11
+2025-11,1,7.0,7.0,50,1,1,5,3,0,Red Bull Racing,M VERSTAPPEN,,,Spielberg,Spielberg,Austria,2025,11
+2025-11,5,8.0,8.0,50,1,1,5,3,0,Kick Sauber,G BORTOLETO,,,Spielberg,Spielberg,Austria,2025,11
+2025-11,12,9.0,9.0,50,1,1,5,3,0,Mercedes,K ANTONELLI,,,Spielberg,Spielberg,Austria,2025,11
+2025-11,10,10.0,10.0,50,1,1,5,3,0,Alpine,P GASLY,,,Spielberg,Spielberg,Austria,2025,11
+2025-11,14,11.0,11.0,50,1,1,5,3,0,Aston Martin,F ALONSO,,,Spielberg,Spielberg,Austria,2025,11
+2025-11,23,12.0,12.0,50,1,1,5,3,0,Williams,A ALBON,,,Spielberg,Spielberg,Austria,2025,11
+2025-11,6,13.0,13.0,50,1,1,5,3,0,Racing Bulls,I HADJAR,,,Spielberg,Spielberg,Austria,2025,11
+2025-11,43,14.0,14.0,50,1,1,5,3,0,Alpine,F COLAPINTO,,,Spielberg,Spielberg,Austria,2025,11
+2025-11,87,15.0,15.0,50,1,1,5,3,0,Haas F1 Team,O BEARMAN,,,Spielberg,Spielberg,Austria,2025,11
+2025-11,18,16.0,16.0,50,1,1,5,3,0,Aston Martin,L STROLL,,,Spielberg,Spielberg,Austria,2025,11
+2025-11,31,17.0,17.0,50,1,1,5,3,0,Haas F1 Team,E OCON,,,Spielberg,Spielberg,Austria,2025,11
+2025-11,22,18.0,18.0,50,1,1,5,3,0,Red Bull Racing,Y TSUNODA,,,Spielberg,Spielberg,Austria,2025,11
+2025-11,55,19.0,19.0,50,1,1,5,3,0,Williams,C SAINZ,,,Spielberg,Spielberg,Austria,2025,11
+2025-11,27,20.0,20.0,50,1,1,5,3,0,Kick Sauber,N HULKENBERG,,,Spielberg,Spielberg,Austria,2025,11
+2025-12,1,1.0,1.0,50,1,1,5,3,1,Red Bull Racing,M VERSTAPPEN,,,Silverstone,Silverstone,United Kingdom,2025,12
+2025-12,81,2.0,2.0,50,1,1,5,3,1,McLaren,O PIASTRI,,,Silverstone,Silverstone,United Kingdom,2025,12
+2025-12,4,3.0,3.0,50,1,1,5,3,1,McLaren,L NORRIS,,,Silverstone,Silverstone,United Kingdom,2025,12
+2025-12,63,4.0,4.0,50,1,1,5,3,0,Mercedes,G RUSSELL,,,Silverstone,Silverstone,United Kingdom,2025,12
+2025-12,44,5.0,5.0,50,1,1,5,3,0,Ferrari,L HAMILTON,,,Silverstone,Silverstone,United Kingdom,2025,12
+2025-12,16,6.0,6.0,50,1,1,5,3,0,Ferrari,C LECLERC,,,Silverstone,Silverstone,United Kingdom,2025,12
+2025-12,12,7.0,7.0,50,1,1,5,3,0,Mercedes,K ANTONELLI,,,Silverstone,Silverstone,United Kingdom,2025,12
+2025-12,87,8.0,8.0,50,1,1,5,3,0,Haas F1 Team,O BEARMAN,,,Silverstone,Silverstone,United Kingdom,2025,12
+2025-12,14,9.0,9.0,50,1,1,5,3,0,Aston Martin,F ALONSO,,,Silverstone,Silverstone,United Kingdom,2025,12
+2025-12,10,10.0,10.0,50,1,1,5,3,0,Alpine,P GASLY,,,Silverstone,Silverstone,United Kingdom,2025,12
+2025-12,55,11.0,11.0,50,1,1,5,3,0,Williams,C SAINZ,,,Silverstone,Silverstone,United Kingdom,2025,12
+2025-12,22,12.0,12.0,50,1,1,5,3,0,Red Bull Racing,Y TSUNODA,,,Silverstone,Silverstone,United Kingdom,2025,12
+2025-12,6,13.0,13.0,50,1,1,5,3,0,Racing Bulls,I HADJAR,,,Silverstone,Silverstone,United Kingdom,2025,12
+2025-12,23,14.0,14.0,50,1,1,5,3,0,Williams,A ALBON,,,Silverstone,Silverstone,United Kingdom,2025,12
+2025-12,31,15.0,15.0,50,1,1,5,3,0,Haas F1 Team,E OCON,,,Silverstone,Silverstone,United Kingdom,2025,12
+2025-12,30,16.0,16.0,50,1,1,5,3,0,Racing Bulls,L LAWSON,,,Silverstone,Silverstone,United Kingdom,2025,12
+2025-12,5,17.0,17.0,50,1,1,5,3,0,Kick Sauber,G BORTOLETO,,,Silverstone,Silverstone,United Kingdom,2025,12
+2025-12,18,18.0,18.0,50,1,1,5,3,0,Aston Martin,L STROLL,,,Silverstone,Silverstone,United Kingdom,2025,12
+2025-12,27,19.0,19.0,50,1,1,5,3,0,Kick Sauber,N HULKENBERG,,,Silverstone,Silverstone,United Kingdom,2025,12
+2025-12,43,20.0,20.0,50,1,1,5,3,0,Alpine,F COLAPINTO,,,Silverstone,Silverstone,United Kingdom,2025,12
+2025-13,4,1.0,1.0,50,1,1,5,3,1,McLaren,L NORRIS,,,Spa-Francorchamps,Spa-Francorchamps,Belgium,2025,13
+2025-13,81,2.0,2.0,50,1,1,5,3,1,McLaren,O PIASTRI,,,Spa-Francorchamps,Spa-Francorchamps,Belgium,2025,13
+2025-13,16,3.0,3.0,50,1,1,5,3,1,Ferrari,C LECLERC,,,Spa-Francorchamps,Spa-Francorchamps,Belgium,2025,13
+2025-13,1,4.0,4.0,50,1,1,5,3,0,Red Bull Racing,M VERSTAPPEN,,,Spa-Francorchamps,Spa-Francorchamps,Belgium,2025,13
+2025-13,23,5.0,5.0,50,1,1,5,3,0,Williams,A ALBON,,,Spa-Francorchamps,Spa-Francorchamps,Belgium,2025,13
+2025-13,63,6.0,6.0,50,1,1,5,3,0,Mercedes,G RUSSELL,,,Spa-Francorchamps,Spa-Francorchamps,Belgium,2025,13
+2025-13,22,7.0,7.0,50,1,1,5,3,0,Red Bull Racing,Y TSUNODA,,,Spa-Francorchamps,Spa-Francorchamps,Belgium,2025,13
+2025-13,6,8.0,8.0,50,1,1,5,3,0,Racing Bulls,I HADJAR,,,Spa-Francorchamps,Spa-Francorchamps,Belgium,2025,13
+2025-13,30,9.0,9.0,50,1,1,5,3,0,Racing Bulls,L LAWSON,,,Spa-Francorchamps,Spa-Francorchamps,Belgium,2025,13
+2025-13,5,10.0,10.0,50,1,1,5,3,0,Kick Sauber,G BORTOLETO,,,Spa-Francorchamps,Spa-Francorchamps,Belgium,2025,13
+2025-13,31,11.0,11.0,50,1,1,5,3,0,Haas F1 Team,E OCON,,,Spa-Francorchamps,Spa-Francorchamps,Belgium,2025,13
+2025-13,87,12.0,12.0,50,1,1,5,3,0,Haas F1 Team,O BEARMAN,,,Spa-Francorchamps,Spa-Francorchamps,Belgium,2025,13
+2025-13,10,13.0,13.0,50,1,1,5,3,0,Alpine,P GASLY,,,Spa-Francorchamps,Spa-Francorchamps,Belgium,2025,13
+2025-13,27,14.0,14.0,50,1,1,5,3,0,Kick Sauber,N HULKENBERG,,,Spa-Francorchamps,Spa-Francorchamps,Belgium,2025,13
+2025-13,55,15.0,15.0,50,1,1,5,3,0,Williams,C SAINZ,,,Spa-Francorchamps,Spa-Francorchamps,Belgium,2025,13
+2025-13,44,16.0,16.0,50,1,1,5,3,0,Ferrari,L HAMILTON,,,Spa-Francorchamps,Spa-Francorchamps,Belgium,2025,13
+2025-13,43,17.0,17.0,50,1,1,5,3,0,Alpine,F COLAPINTO,,,Spa-Francorchamps,Spa-Francorchamps,Belgium,2025,13
+2025-13,12,18.0,18.0,50,1,1,5,3,0,Mercedes,K ANTONELLI,,,Spa-Francorchamps,Spa-Francorchamps,Belgium,2025,13
+2025-13,14,19.0,19.0,50,1,1,5,3,0,Aston Martin,F ALONSO,,,Spa-Francorchamps,Spa-Francorchamps,Belgium,2025,13
+2025-13,18,20.0,20.0,50,1,1,5,3,0,Aston Martin,L STROLL,,,Spa-Francorchamps,Spa-Francorchamps,Belgium,2025,13
+2025-14,16,1.0,1.0,50,1,1,5,3,1,Ferrari,C LECLERC,,,Budapest,Budapest,Hungary,2025,14
+2025-14,81,2.0,2.0,50,1,1,5,3,1,McLaren,O PIASTRI,,,Budapest,Budapest,Hungary,2025,14
+2025-14,4,3.0,3.0,50,1,1,5,3,1,McLaren,L NORRIS,,,Budapest,Budapest,Hungary,2025,14
+2025-14,63,4.0,4.0,50,1,1,5,3,0,Mercedes,G RUSSELL,,,Budapest,Budapest,Hungary,2025,14
+2025-14,14,5.0,5.0,50,1,1,5,3,0,Aston Martin,F ALONSO,,,Budapest,Budapest,Hungary,2025,14
+2025-14,18,6.0,6.0,50,1,1,5,3,0,Aston Martin,L STROLL,,,Budapest,Budapest,Hungary,2025,14
+2025-14,5,7.0,7.0,50,1,1,5,3,0,Kick Sauber,G BORTOLETO,,,Budapest,Budapest,Hungary,2025,14
+2025-14,1,8.0,8.0,50,1,1,5,3,0,Red Bull Racing,M VERSTAPPEN,,,Budapest,Budapest,Hungary,2025,14
+2025-14,30,9.0,9.0,50,1,1,5,3,0,Racing Bulls,L LAWSON,,,Budapest,Budapest,Hungary,2025,14
+2025-14,6,10.0,10.0,50,1,1,5,3,0,Racing Bulls,I HADJAR,,,Budapest,Budapest,Hungary,2025,14
+2025-14,87,11.0,11.0,50,1,1,5,3,0,Haas F1 Team,O BEARMAN,,,Budapest,Budapest,Hungary,2025,14
+2025-14,44,12.0,12.0,50,1,1,5,3,0,Ferrari,L HAMILTON,,,Budapest,Budapest,Hungary,2025,14
+2025-14,55,13.0,13.0,50,1,1,5,3,0,Williams,C SAINZ,,,Budapest,Budapest,Hungary,2025,14
+2025-14,43,14.0,14.0,50,1,1,5,3,0,Alpine,F COLAPINTO,,,Budapest,Budapest,Hungary,2025,14
+2025-14,12,15.0,15.0,50,1,1,5,3,0,Mercedes,K ANTONELLI,,,Budapest,Budapest,Hungary,2025,14
+2025-14,22,16.0,16.0,50,1,1,5,3,0,Red Bull Racing,Y TSUNODA,,,Budapest,Budapest,Hungary,2025,14
+2025-14,10,17.0,17.0,50,1,1,5,3,0,Alpine,P GASLY,,,Budapest,Budapest,Hungary,2025,14
+2025-14,31,18.0,18.0,50,1,1,5,3,0,Haas F1 Team,E OCON,,,Budapest,Budapest,Hungary,2025,14
+2025-14,27,19.0,19.0,50,1,1,5,3,0,Kick Sauber,N HULKENBERG,,,Budapest,Budapest,Hungary,2025,14
+2025-14,23,20.0,20.0,50,1,1,5,3,0,Williams,A ALBON,,,Budapest,Budapest,Hungary,2025,14
+2025-15,81,1.0,1.0,50,1,1,5,3,1,McLaren,O PIASTRI,,,Zandvoort,Zandvoort,Netherlands,2025,15
+2025-15,4,2.0,2.0,50,1,1,5,3,1,McLaren,L NORRIS,,,Zandvoort,Zandvoort,Netherlands,2025,15
+2025-15,1,3.0,3.0,50,1,1,5,3,1,Red Bull Racing,M VERSTAPPEN,,,Zandvoort,Zandvoort,Netherlands,2025,15
+2025-15,6,4.0,4.0,50,1,1,5,3,0,Racing Bulls,I HADJAR,,,Zandvoort,Zandvoort,Netherlands,2025,15
+2025-15,63,5.0,5.0,50,1,1,5,3,0,Mercedes,G RUSSELL,,,Zandvoort,Zandvoort,Netherlands,2025,15
+2025-15,16,6.0,6.0,50,1,1,5,3,0,Ferrari,C LECLERC,,,Zandvoort,Zandvoort,Netherlands,2025,15
+2025-15,44,7.0,7.0,50,1,1,5,3,0,Ferrari,L HAMILTON,,,Zandvoort,Zandvoort,Netherlands,2025,15
+2025-15,30,8.0,8.0,50,1,1,5,3,0,Racing Bulls,L LAWSON,,,Zandvoort,Zandvoort,Netherlands,2025,15
+2025-15,55,9.0,9.0,50,1,1,5,3,0,Williams,C SAINZ,,,Zandvoort,Zandvoort,Netherlands,2025,15
+2025-15,14,10.0,10.0,50,1,1,5,3,0,Aston Martin,F ALONSO,,,Zandvoort,Zandvoort,Netherlands,2025,15
+2025-15,12,11.0,11.0,50,1,1,5,3,0,Mercedes,K ANTONELLI,,,Zandvoort,Zandvoort,Netherlands,2025,15
+2025-15,22,12.0,12.0,50,1,1,5,3,0,Red Bull Racing,Y TSUNODA,,,Zandvoort,Zandvoort,Netherlands,2025,15
+2025-15,5,13.0,13.0,50,1,1,5,3,0,Kick Sauber,G BORTOLETO,,,Zandvoort,Zandvoort,Netherlands,2025,15
+2025-15,10,14.0,14.0,50,1,1,5,3,0,Alpine,P GASLY,,,Zandvoort,Zandvoort,Netherlands,2025,15
+2025-15,23,15.0,15.0,50,1,1,5,3,0,Williams,A ALBON,,,Zandvoort,Zandvoort,Netherlands,2025,15
+2025-15,43,16.0,16.0,50,1,1,5,3,0,Alpine,F COLAPINTO,,,Zandvoort,Zandvoort,Netherlands,2025,15
+2025-15,27,17.0,17.0,50,1,1,5,3,0,Kick Sauber,N HULKENBERG,,,Zandvoort,Zandvoort,Netherlands,2025,15
+2025-15,31,18.0,18.0,50,1,1,5,3,0,Haas F1 Team,E OCON,,,Zandvoort,Zandvoort,Netherlands,2025,15
+2025-15,87,19.0,19.0,50,1,1,5,3,0,Haas F1 Team,O BEARMAN,,,Zandvoort,Zandvoort,Netherlands,2025,15
+2025-15,18,20.0,20.0,50,1,1,5,3,0,Aston Martin,L STROLL,,,Zandvoort,Zandvoort,Netherlands,2025,15
